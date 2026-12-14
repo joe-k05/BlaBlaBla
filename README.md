@@ -2,7 +2,7 @@
 
 A static study site for five engineering subjects. Use grid or list view to open a subject, select a unit, filter by marks and expand any combination of answers. Press / for global search. Subject and unit search also match answer text. Global and subject results link to specific questions and open matching answers. Copy Answer copies the underlying Markdown.
 
-The initial import contains 405 questions and 405 answers across 25 units. The source archive omitted 39 referenced SVGs. See [the initial file list](MISSING_DIAGRAMS.md) and run the validator for current results.
+The initial import contains 405 questions and 405 answers across 25 units. The 39 diagrams supplied separately are now included. See [the diagram inventory](MISSING_DIAGRAMS.md) and run the validator for current results.
 
 ## Run locally
 

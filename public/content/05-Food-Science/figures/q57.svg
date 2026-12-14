@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" role="img" aria-labelledby="title"><title id="title">Freezing curve of perishable food</title><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#23364a"/></marker><marker id="bluearr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#176c9b"/></marker></defs>
+<rect x="0" y="0" width="900" height="480" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="450.0" y="34" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" text-anchor="middle" fill="#23364a" font-weight="700"><tspan x="450.0" dy="0">Freezing curve of perishable food</tspan></text>
+<text x="450.0" y="61" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#64748b" font-weight="400"><tspan x="450.0" dy="0">Illustrative temperature–time profile; no fixed product-specific temperatures</tspan></text>
+<line x1="105" y1="350" x2="825" y2="350" stroke="#23364a" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="105" y1="350" x2="105" y2="95" stroke="#23364a" stroke-width="2" marker-end="url(#arr)"/>
+<text x="465.0" y="388" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="465.0" dy="0">Time</tspan></text>
+<text x="105" y="83" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="start" fill="#23364a" font-weight="400"><tspan x="105" dy="0">Temperature (°C)</tspan></text>
+<line x1="105" y1="150" x2="800" y2="150" stroke="#64748b" stroke-width="1" stroke-dasharray="7 5"/>
+<text x="94" y="155" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="end" fill="#23364a" font-weight="400"><tspan x="94" dy="0">0</tspan></text>
+<line x1="105" y1="210" x2="370" y2="210" stroke="#64748b" stroke-width="1" stroke-dasharray="7 5"/>
+<text x="110" y="187" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" fill="#64748b" font-weight="400"><tspan x="110" dy="0">Initial freezing</tspan><tspan x="110" dy="16.900000000000002">point</tspan></text>
+<path d="M165 110 L310 250 L340 210 C430 215 525 245 590 260 L740 320" fill="none" stroke="#176c9b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="165" cy="110" r="4" fill="#176c9b" stroke="#176c9b" stroke-width="2"/>
+<text x="165" y="98" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#176c9b" font-weight="700"><tspan x="165" dy="0">A</tspan></text>
+<circle cx="310" cy="250" r="4" fill="#176c9b" stroke="#176c9b" stroke-width="2"/>
+<text x="294" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#176c9b" font-weight="700"><tspan x="294" dy="0">B</tspan></text>
+<circle cx="340" cy="210" r="4" fill="#176c9b" stroke="#176c9b" stroke-width="2"/>
+<text x="340" y="198" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#176c9b" font-weight="700"><tspan x="340" dy="0">C</tspan></text>
+<circle cx="590" cy="260" r="4" fill="#176c9b" stroke="#176c9b" stroke-width="2"/>
+<text x="598" y="248" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#176c9b" font-weight="700"><tspan x="598" dy="0">D</tspan></text>
+<circle cx="740" cy="320" r="4" fill="#176c9b" stroke="#176c9b" stroke-width="2"/>
+<text x="750" y="310" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#176c9b" font-weight="700"><tspan x="750" dy="0">E</tspan></text>
+<text x="207" y="304" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="207" dy="0">A–B: sensible cooling</tspan></text>
+<text x="407" y="290" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="407" dy="0">B–C: nucleation</tspan></text>
+<text x="505" y="187" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="505" dy="0">C–D: progressive ice formation</tspan></text>
+<text x="695" y="268" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="695" dy="0">D–E: cooling</tspan></text>
+<text x="450" y="420" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="450" dy="0">B–C: latent heat release (recalescence); ΔT_f ≈ iK_fm for dilute ideal solutions.</tspan></text>
+<text x="450.0" y="460" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#64748b" font-weight="400"><tspan x="450.0" dy="0">Freezing rate affects crystal size; real foods freeze over a temperature range.</tspan></text>
+</svg>

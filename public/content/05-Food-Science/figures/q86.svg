@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 430" width="1020" height="430" role="img" aria-labelledby="title"><title id="title">Closed-loop feedback control system</title><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#23364a"/></marker><marker id="bluearr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#176c9b"/></marker></defs>
+<rect x="0" y="0" width="1020" height="430" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="510.0" y="34" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" text-anchor="middle" fill="#23364a" font-weight="700"><tspan x="510.0" dy="0">Closed-loop feedback control system</tspan></text>
+<text x="510.0" y="61" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#64748b" font-weight="400"><tspan x="510.0" dy="0">Example: temperature control of a steam-heated juice exchanger</tspan></text>
+<text x="85" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="85" dy="0">Setpoint r</tspan></text>
+<line x1="35" y1="190" x2="145" y2="190" stroke="#23364a" stroke-width="2" marker-end="url(#arr)"/>
+<circle cx="165" cy="190" r="19" fill="white" stroke="#23364a" stroke-width="2"/>
+<text x="159" y="185" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="159" dy="0">+</tspan></text>
+<text x="164" y="209" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="164" dy="0">−</tspan></text>
+<line x1="184" y1="190" x2="260" y2="190" stroke="#23364a" stroke-width="2" marker-end="url(#arr)"/>
+<text x="221" y="176" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="221" dy="0">Error e</tspan></text>
+<rect x="265" y="150" width="145" height="80" rx="8" fill="#eaf4f8" stroke="#23364a" stroke-width="2"/>
+<text x="337.5" y="196.12" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#23364a" font-weight="700"><tspan x="337.5" dy="0">Controller</tspan></text>
+<rect x="450" y="150" width="145" height="80" rx="8" fill="#eaf4f8" stroke="#23364a" stroke-width="2"/>
+<text x="522.5" y="185.04" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#23364a" font-weight="700"><tspan x="522.5" dy="0">Actuator</tspan><tspan x="522.5" dy="20.8">Steam valve</tspan></text>
+<rect x="635" y="150" width="145" height="80" rx="8" fill="#eaf4f8" stroke="#23364a" stroke-width="2"/>
+<text x="707.5" y="185.04" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#23364a" font-weight="700"><tspan x="707.5" dy="0">Process</tspan><tspan x="707.5" dy="20.8">Heat exchanger</tspan></text>
+<line x1="410" y1="190" x2="446" y2="190" stroke="#23364a" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="595" y1="190" x2="631" y2="190" stroke="#23364a" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="780" y1="190" x2="960" y2="190" stroke="#23364a" stroke-width="2" marker-end="url(#arr)"/>
+<text x="920" y="175" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="920" dy="0">Output y</tspan></text>
+<line x1="707" y1="90" x2="707" y2="146" stroke="#23364a" stroke-width="2" marker-end="url(#arr)"/>
+<text x="707" y="82" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="707" dy="0">Disturbance</tspan></text>
+<rect x="470" y="285" width="210" height="65" rx="8" fill="#eaf4f8" stroke="#23364a" stroke-width="2"/>
+<text x="575.0" y="323.28" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="700"><tspan x="575.0" dy="0">Sensor / transmitter</tspan></text>
+<path d="M870 190 V317 H684" fill="none" stroke="#176c9b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M470 317 H165 V212" fill="none" stroke="#176c9b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<text x="312" y="307" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#176c9b" font-weight="400"><tspan x="312" dy="0">Measured output y_m</tspan></text>
+<text x="510.0" y="410" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#64748b" font-weight="400"><tspan x="510.0" dy="0">e(t) = r(t) − y_m(t); controller adjusts the manipulated variable.</tspan></text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-labelledby="title"><title id="title">Four domains of ethics</title><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#23364a"/></marker><marker id="bluearr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#176c9b"/></marker></defs>
+<rect x="0" y="0" width="900" height="470" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="450.0" y="34" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" text-anchor="middle" fill="#23364a" font-weight="700"><tspan x="450.0" dy="0">Four domains of ethics</tspan></text>
+<text x="450.0" y="61" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#64748b" font-weight="400"><tspan x="450.0" dy="0">Expanding moral consideration in AI decision-making</tspan></text>
+<rect x="36" y="112" width="195" height="58" rx="8" fill="#eaf4f8" stroke="#23364a" stroke-width="2"/>
+<text x="133.5" y="148.14" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" text-anchor="middle" fill="#23364a" font-weight="700"><tspan x="133.5" dy="0">Self</tspan></text>
+<rect x="36" y="183" width="195" height="146" rx="8" fill="#f2f5f8" stroke="#23364a" stroke-width="2"/>
+<text x="133.5" y="216" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="133.5" dy="0">Integrity and</tspan><tspan x="133.5" dy="22.1">responsibility</tspan></text>
+<text x="133.5" y="291" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#176c9b" font-weight="700"><tspan x="133.5" dy="0">Verify AI work</tspan></text>
+<rect x="247" y="112" width="195" height="58" rx="8" fill="#eaf4f8" stroke="#23364a" stroke-width="2"/>
+<text x="344.5" y="148.14" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" text-anchor="middle" fill="#23364a" font-weight="700"><tspan x="344.5" dy="0">Friend</tspan></text>
+<rect x="247" y="183" width="195" height="146" rx="8" fill="#f2f5f8" stroke="#23364a" stroke-width="2"/>
+<text x="344.5" y="216" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="344.5" dy="0">Care, loyalty</tspan><tspan x="344.5" dy="22.1">and trust</tspan></text>
+<text x="344.5" y="291" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#176c9b" font-weight="700"><tspan x="344.5" dy="0">Respect consent</tspan></text>
+<line x1="232" y1="141" x2="244" y2="141" stroke="#23364a" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="458" y="112" width="195" height="58" rx="8" fill="#eaf4f8" stroke="#23364a" stroke-width="2"/>
+<text x="555.5" y="148.14" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" text-anchor="middle" fill="#23364a" font-weight="700"><tspan x="555.5" dy="0">Stranger</tspan></text>
+<rect x="458" y="183" width="195" height="146" rx="8" fill="#f2f5f8" stroke="#23364a" stroke-width="2"/>
+<text x="555.5" y="216" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="555.5" dy="0">Justice, dignity</tspan><tspan x="555.5" dy="22.1">and impartiality</tspan></text>
+<text x="555.5" y="291" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#176c9b" font-weight="700"><tspan x="555.5" dy="0">Fair recruitment</tspan></text>
+<line x1="443" y1="141" x2="455" y2="141" stroke="#23364a" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="669" y="112" width="195" height="58" rx="8" fill="#eaf4f8" stroke="#23364a" stroke-width="2"/>
+<text x="766.5" y="148.14" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" text-anchor="middle" fill="#23364a" font-weight="700"><tspan x="766.5" dy="0">World</tspan></text>
+<rect x="669" y="183" width="195" height="146" rx="8" fill="#f2f5f8" stroke="#23364a" stroke-width="2"/>
+<text x="766.5" y="216" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="766.5" dy="0">Collective welfare</tspan><tspan x="766.5" dy="22.1">and environment</tspan></text>
+<text x="766.5" y="291" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#176c9b" font-weight="700"><tspan x="766.5" dy="0">Assess AI impacts</tspan></text>
+<line x1="654" y1="141" x2="666" y2="141" stroke="#23364a" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="133" y1="345" x2="764" y2="345" stroke="#176c9b" stroke-width="3" marker-end="url(#bluearr)"/>
+<text x="450" y="378" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="450" dy="0">Individual conduct → interpersonal duties → impartiality → shared welfare</tspan></text>
+<text x="450.0" y="450" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#64748b" font-weight="400"><tspan x="450.0" dy="0">Application of the four domains in Q11; not a verified original textbook taxonomy.</tspan></text>
+</svg>

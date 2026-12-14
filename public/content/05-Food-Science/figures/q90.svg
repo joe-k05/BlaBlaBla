@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 525" width="900" height="525" role="img" aria-labelledby="title"><title id="title">Sanitary liquid-food storage tank</title><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#23364a"/></marker><marker id="bluearr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#176c9b"/></marker></defs>
+<rect x="0" y="0" width="900" height="525" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="450.0" y="34" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" text-anchor="middle" fill="#23364a" font-weight="700"><tspan x="450.0" dy="0">Sanitary liquid-food storage tank</tspan></text>
+<text x="450.0" y="61" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#64748b" font-weight="400"><tspan x="450.0" dy="0">Design features for hygienic handling, temperature control and drainage</tspan></text>
+<g transform="translate(0 15)">
+<path d="M300 154 Q300 111 455 111 Q610 111 610 154 V342 L455 400 L300 342 Z" fill="#dceaf0" stroke="#23364a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M318 160 Q318 128 455 128 Q592 128 592 160 V330 L455 379 L318 330 Z" fill="#eff7fa" stroke="#23364a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="455" y1="85" x2="455" y2="295" stroke="#23364a" stroke-width="4"/>
+<rect x="425" y="65" width="60" height="34" rx="4" fill="#d5e0e7" stroke="#23364a" stroke-width="2"/>
+<path d="M410 283 H500 M421 274 L489 292" fill="none" stroke="#23364a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100 168 H300" fill="none" stroke="#176c9b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<text x="100" y="149" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="start" fill="#23364a" font-weight="400"><tspan x="100" dy="0">Sanitary inlet</tspan></text>
+<path d="M540 112 V70 H620" fill="none" stroke="#23364a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<text x="640" y="76" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="start" fill="#23364a" font-weight="400"><tspan x="640" dy="0">Vent</tspan></text>
+<path d="M380 112 V76 H280" fill="none" stroke="#176c9b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="265" y="81" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="end" fill="#23364a" font-weight="400"><tspan x="265" dy="0">CIP spray</tspan></text>
+<line x1="380" y1="112" x2="380" y2="151" stroke="#176c9b" stroke-width="2"/>
+<path d="M360 158 L380 151 L400 158" fill="none" stroke="#176c9b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="700" y="162" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="700" dy="0">Insulation / jacket</tspan></text>
+<line x1="650" y1="170" x2="610" y2="200" stroke="#23364a" stroke-width="2" marker-end="url(#arr)"/>
+<text x="735" y="248" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="735" dy="0">Temperature / level</tspan><tspan x="735" dy="20.8">sensors</tspan></text>
+<line x1="660" y1="255" x2="592" y2="255" stroke="#23364a" stroke-width="2" marker-end="url(#arr)"/>
+<text x="185" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="185" dy="0">Agitator</tspan></text>
+<line x1="240" y1="270" x2="407" y2="283" stroke="#23364a" stroke-width="2" marker-end="url(#arr)"/>
+<text x="700" y="351" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="700" dy="0">Sloped bottom</tspan></text>
+<line x1="630" y1="355" x2="570" y2="358" stroke="#23364a" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M455 400 V441 H720" fill="none" stroke="#176c9b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M500 431 L520 451 L520 431 L500 451 Z" fill="white" stroke="#23364a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="550" y="468" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="550" dy="0">Sanitary valve → pump → process</tspan></text>
+</g>
+</svg>

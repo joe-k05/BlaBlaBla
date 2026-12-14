@@ -89,7 +89,7 @@ Use local PNG, JPG, JPEG, WebP, SVG or GIF files. Place shared images in `public
 ![Supplied description](../../assets/images/figure.png)
 ```
 
-For existing links such as `assets/q5.svg` place the original file in the unit folder's assets subfolder. See [missing files](MISSING_DIAGRAMS.md). Match capitalization exactly. Use descriptive alternative text. The site displays an unavailable message for missing files. Supply only trusted static images.
+For existing links such as `assets/q5.svg` place the original file in the unit folder's assets subfolder. See [diagram inventory](MISSING_DIAGRAMS.md). Match capitalization exactly. Use descriptive alternative text. The site displays an unavailable message for missing files. Supply only trusted static images.
 
 ## Check an update
 

@@ -1,6 +1,6 @@
-# Diagrams missing from the original ZIP
+# Diagram inventory
 
-These 39 references were present in the supplied Markdown. Add the original SVGs at the paths below and rerun validation. This list records the initial import.
+All 39 diagrams referenced by the original Markdown were added from ExamPrep_Missing_39_Diagrams.zip. Run `npm run validate:content` to check current references.
 
 | Supplied description | Expected path |
 | --- | --- |

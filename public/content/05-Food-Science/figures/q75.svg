@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-labelledby="title"><title id="title">Moist-heat retort sterilization</title><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#23364a"/></marker><marker id="bluearr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#176c9b"/></marker></defs>
+<rect x="0" y="0" width="900" height="460" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="450.0" y="34" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" text-anchor="middle" fill="#23364a" font-weight="700"><tspan x="450.0" dy="0">Moist-heat retort sterilization</tspan></text>
+<text x="450.0" y="61" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#64748b" font-weight="400"><tspan x="450.0" dy="0">Sealed containers heated in a pressurized vessel, then cooled</tspan></text>
+<rect x="260" y="125" width="380" height="230" rx="45" fill="#e7f1f6" stroke="#23364a" stroke-width="3"/>
+<rect x="285" y="150" width="330" height="180" rx="25" fill="#f9fcfd" stroke="#23364a" stroke-width="2"/>
+<text x="450" y="182" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" text-anchor="middle" fill="#23364a" font-weight="700"><tspan x="450" dy="0">Sealed cans on racks</tspan></text>
+<line x1="310" y1="248" x2="590" y2="248" stroke="#64748b" stroke-width="3"/>
+<rect x="325" y="213" width="40" height="32" rx="3" fill="#dae3e8" stroke="#23364a" stroke-width="2"/>
+<ellipse cx="345" cy="213" rx="20" ry="5" fill="#dfe8ed" stroke="#23364a" stroke-width="1.6"/>
+<rect x="390" y="213" width="40" height="32" rx="3" fill="#dae3e8" stroke="#23364a" stroke-width="2"/>
+<ellipse cx="410" cy="213" rx="20" ry="5" fill="#dfe8ed" stroke="#23364a" stroke-width="1.6"/>
+<rect x="455" y="213" width="40" height="32" rx="3" fill="#dae3e8" stroke="#23364a" stroke-width="2"/>
+<ellipse cx="475" cy="213" rx="20" ry="5" fill="#dfe8ed" stroke="#23364a" stroke-width="1.6"/>
+<rect x="520" y="213" width="40" height="32" rx="3" fill="#dae3e8" stroke="#23364a" stroke-width="2"/>
+<ellipse cx="540" cy="213" rx="20" ry="5" fill="#dfe8ed" stroke="#23364a" stroke-width="1.6"/>
+<line x1="310" y1="310" x2="590" y2="310" stroke="#64748b" stroke-width="3"/>
+<rect x="325" y="275" width="40" height="32" rx="3" fill="#dae3e8" stroke="#23364a" stroke-width="2"/>
+<ellipse cx="345" cy="275" rx="20" ry="5" fill="#dfe8ed" stroke="#23364a" stroke-width="1.6"/>
+<rect x="390" y="275" width="40" height="32" rx="3" fill="#dae3e8" stroke="#23364a" stroke-width="2"/>
+<ellipse cx="410" cy="275" rx="20" ry="5" fill="#dfe8ed" stroke="#23364a" stroke-width="1.6"/>
+<rect x="455" y="275" width="40" height="32" rx="3" fill="#dae3e8" stroke="#23364a" stroke-width="2"/>
+<ellipse cx="475" cy="275" rx="20" ry="5" fill="#dfe8ed" stroke="#23364a" stroke-width="1.6"/>
+<rect x="520" y="275" width="40" height="32" rx="3" fill="#dae3e8" stroke="#23364a" stroke-width="2"/>
+<ellipse cx="540" cy="275" rx="20" ry="5" fill="#dfe8ed" stroke="#23364a" stroke-width="1.6"/>
+<path d="M65 175 H260" fill="none" stroke="#176c9b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<text x="65" y="142" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="start" fill="#23364a" font-weight="400"><tspan x="65" dy="0">Steam / heating</tspan><tspan x="65" dy="20.8">medium</tspan></text>
+<path d="M65 305 H260" fill="none" stroke="#176c9b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<text x="65" y="288" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="start" fill="#23364a" font-weight="400"><tspan x="65" dy="0">Cooling water</tspan></text>
+<path d="M450 125 V92 H720" fill="none" stroke="#23364a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="450" cy="92" r="19" fill="white" stroke="#23364a" stroke-width="2"/>
+<line x1="450" y1="92" x2="460" y2="81" stroke="#23364a" stroke-width="2"/>
+<text x="730" y="82" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="end" fill="#23364a" font-weight="400"><tspan x="730" dy="0">T / pressure monitor</tspan></text>
+<path d="M640 315 H795 V350" fill="none" stroke="#176c9b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<text x="730" y="374" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="730" dy="0">Condensate / drain</tspan></text>
+<text x="450.0" y="440" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#64748b" font-weight="400"><tspan x="450.0" dy="0">Validated time–temperature schedule and cold-spot lethality; controlled cooling.</tspan></text>
+</svg>

@@ -1,1 +1,2 @@
 public/content/**/*.md -text
+public/content/**/*.svg -text

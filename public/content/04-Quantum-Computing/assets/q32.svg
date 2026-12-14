@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 465" width="900" height="465" role="img" aria-labelledby="title"><title id="title">Grover rotations in the search subspace</title><defs><marker id="arr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#23364a"/></marker><marker id="bluearr" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9 Z" fill="#176c9b"/></marker></defs>
+<rect x="0" y="0" width="900" height="465" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="450.0" y="34" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" text-anchor="middle" fill="#23364a" font-weight="700"><tspan x="450.0" dy="0">Grover rotations in the search subspace</tspan></text>
+<text x="450.0" y="61" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#64748b" font-weight="400"><tspan x="450.0" dy="0">Illustration: N = 4, M = 1, θ = π/6</tspan></text>
+<line x1="245" y1="345" x2="525" y2="345" stroke="#23364a" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="245" y1="345" x2="245" y2="95" stroke="#23364a" stroke-width="2" marker-end="url(#arr)"/>
+<text x="530" y="370" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="530" dy="0">|r⟩ unmarked</tspan></text>
+<text x="230" y="90" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="end" fill="#23364a" font-weight="400"><tspan x="230" dy="0">|w⟩ marked</tspan></text>
+<path d="M470 345 A225 225 0 0 0 245 120" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<line x1="245" y1="345" x2="439.8557158514987" y2="232.5" stroke="#176c9b" stroke-width="3" marker-end="url(#bluearr)"/>
+<text x="455.8557158514987" y="224.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" text-anchor="start" fill="#176c9b" font-weight="400"><tspan x="455.8557158514987" dy="0">|s⟩</tspan></text>
+<line x1="245" y1="345" x2="245" y2="120" stroke="#23775e" stroke-width="3" marker-end="url(#arr)"/>
+<text x="263" y="124" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" text-anchor="start" fill="#23775e" font-weight="400"><tspan x="263" dy="0">G|s⟩ = |w⟩</tspan></text>
+<path d="M300 345 A55 55 0 0 0 292.6313972081441 317.5" fill="none" stroke="#ab5a23" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="315" y="331" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#ab5a23" font-weight="400"><tspan x="315" dy="0">θ</tspan></text>
+<path d="M331.6025403784439 295.0 A100 100 0 0 0 245 245" fill="none" stroke="#ab5a23" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<text x="311" y="240" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#ab5a23" font-weight="400"><tspan x="311" dy="0">2θ</tspan></text>
+<rect x="560" y="104" width="310" height="205" rx="8" fill="#f2f5f8" stroke="#23364a" stroke-width="2"/>
+<text x="715" y="141" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" text-anchor="middle" fill="#23364a" font-weight="700"><tspan x="715" dy="0">One iteration</tspan></text>
+<text x="715" y="180" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="715" dy="0">θ + 2θ = 3θ = π/2</tspan></text>
+<text x="715" y="221" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="715" dy="0">P₁ = sin²(3θ) = 1</tspan></text>
+<text x="715" y="265" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#23364a" font-weight="400"><tspan x="715" dy="0">Oracle + diffusion</tspan></text>
+<text x="450.0" y="445" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#64748b" font-weight="400"><tspan x="450.0" dy="0">After k iterations, the state angle from |r⟩ is (2k + 1)θ.</tspan></text>
+</svg>
